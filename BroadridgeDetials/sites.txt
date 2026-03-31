@@ -1,0 +1,32 @@
+https://ikare.broadridge.net/mis/logon.do -- Icakr porteal
+
+https://brhelix-dwp.onbmc.com/dwp/app/#/activity --> OneBR Portal
+
+https://storefront.broadridge.net/Citrix/BroadridgeIntStoreWeb/ --> Citrix Workspace
+
+https://jenkins-edw-prod.devops.broadridge.net/job/ICS-BRCCPP_QA/job/BRCCPP-PKG-DEPLOY/ --> BRCCPP-PKG-DEPLOY [ICS-BRCCPP_QA] [Jenkins] 
+
+https://broadridge.sharepoint.com/sites/main/ --> Share point
+
+https://us-east-1.webclient.amazonworkspaces.com/wsp.html -- (AWS2508-IFDSG9G- machine id )aws login SLiad+TDJGU7 (mekalar BR@
+
+
+
+ssh 
+ssh MekalaR@edhlsfepd004.otprod.dstcorp.net
+edhlsfepd004.otprod.dstcorp.net 
+username -> MekalaR -- BR@Welcome2025
+
+
+Jinkins 
+
+https://jenkins-oc.devops.broadridge.net/login?from=%2Fuser%2Fselvarajus%2Fmy-views%2Fview%2Fall%2Fbuilds
+mekalaR
+BR@Welcome2025
+
+////
+
+ssh root@94.249.213.88 -p 2288
+@bdB724JAA7@JfGV@#D
+
+gph_7wa00dib4Uc5WEja7Dxz1J2EUnlFluO1oz1Bk
